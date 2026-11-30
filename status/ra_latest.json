@@ -1,8 +1,19 @@
 {
-  "checked_at": "2026-11-29T20:23:50.108957+00:00",
+  "checked_at": "2026-11-30T02:09:45.046304+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1y8qwi5",
+      "created_utc": 1795990011,
+      "title": "PhantomBuster is great for one-off scrapes. What are you using for ongoing LinkedIn campaigns?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "LighthouseBro",
+      "url": "https://www.reddit.com/r/automation/comments/1y8qwi5/phantombuster_is_great_for_oneoff_scrapes_what/",
+      "body": "I like PhantomBuster a lot for the quick jobs. Grab people who commented on a post, export a search, done. It covers other networks too, which is handy. It gets awkward once the outreach is ongoing. I'm chaining phantoms, moving sheets between steps, and I've never felt great about how it talks to LinkedIn when the same actions run every day. For that part I moved to Linked Helper. Visits, connects, follow-ups, engagement, inbox, CRM sync. It works in its own browser and types and clicks through the actions, and I set the limits and working hours myself. Feels better for something that's on al",
+      "new": true
+    },
     {
       "id": "1y8kuyw",
       "created_utc": 1795974918,
@@ -12,18 +23,18 @@
       "author": "ZakaFuture",
       "url": "https://www.reddit.com/r/automation/comments/1y8kuyw/how_do_you_stop_a_client_faq_assistant_from/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1y8hqnk",
       "created_utc": 1795967252,
       "title": "Recommend tools/tutorials to capture text from screen clips, videos?",
       "score": 2,
-      "num_comments": 11,
+      "num_comments": 13,
       "author": "GenesOutside",
       "url": "https://www.reddit.com/r/automation/comments/1y8hqnk/recommend_toolstutorials_to_capture_text_from/",
       "body": "My end goal is to have a variety of screen clips and videos converted to documents that I can save in their respective folders. I am using my MacBook, migrating from Windows. I have saved a ton screen clips, YouTube and Facebook shorts and videos, some to be filed properly, most to be converted to text to be useful. I want to take out as many of the slow manual steps as possible. I don't know what tools and tutorials to start looking at. I currently use copilot a little bit and I'm thinking about using Claude for part of the workflow.",
-      "new": true
+      "new": false
     },
     {
       "id": "1y84kdw",
@@ -52,7 +63,7 @@
       "created_utc": 1795872325,
       "title": "What are some good Fyxer alternatives for emails and follow-ups?",
       "score": 2,
-      "num_comments": 11,
+      "num_comments": 12,
       "author": "Daniel_Mitchell24",
       "url": "https://www.reddit.com/r/automation/comments/1y7m1jc/what_are_some_good_fyxer_alternatives_for_emails/",
       "body": "I've been trying to find something that actually takes work off my plates instead of just making the inbox look cleaner. Fyxer seems useful for email management, but I'm more interested in tools that can also handle follow-ups, scheduling and the small admin task that usually pile up. I've been looking at options like Shortwave, Superhuman and Lindy. For anyone using one of these, which one has actually reduced the amount of manual checking you have to?",
@@ -231,17 +242,6 @@
       "num_comments": 1,
       "author": "Plastic_Shine5068",
       "url": "https://www.reddit.com/r/automation/comments/1y40bj3/anyone_here_using_ramp_inspect_for_bug/",
-      "body": "[removed]",
-      "new": false
-    },
-    {
-      "id": "1y3s4lz",
-      "created_utc": 1795463237,
-      "title": "Does anybody know what stack these channels use to make content?",
-      "score": 1,
-      "num_comments": 1,
-      "author": "Grouchy-Complaint246",
-      "url": "https://www.reddit.com/r/automation/comments/1y3s4lz/does_anybody_know_what_stack_these_channels_use/",
       "body": "[removed]",
       "new": false
     }
