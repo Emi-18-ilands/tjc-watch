@@ -1,8 +1,30 @@
 {
-  "checked_at": "2026-12-03T18:44:22.774742+00:00",
+  "checked_at": "2026-12-04T09:54:01.144673+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1yc6tao",
+      "created_utc": 1796335413,
+      "title": "Looking for feedback on the verification proof receipt for ai-agentic workflow",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Common_Dream9420",
+      "url": "https://www.reddit.com/r/automation/comments/1yc6tao/looking_for_feedback_on_the_verification_proof/",
+      "body": "We recently worked with a design partner and build their workflow verification pipeline based on WhatsApp twin from FetchSandbox, if you are building automation with AI... and if you could timebox for 10-15mins on the receipt design, appreciate your feedback please!! \\[sharing receipt in the first comment\\] And if you could answer one question, how are you validating your workflows today? against real service provider Sandboxes?",
+      "new": true
+    },
+    {
+      "id": "1yc51sm",
+      "created_utc": 1796331025,
+      "title": "Looking for advice on automating my AI news monitoring on a budget (n8n vs. Feedly vs. other tools?)",
+      "score": 3,
+      "num_comments": 15,
+      "author": "KuromiNight",
+      "url": "https://www.reddit.com/r/automation/comments/1yc51sm/looking_for_advice_on_automating_my_ai_news/",
+      "body": "Hi everyone, I want to set up an automated monitoring system (daily or weekly) to keep up with three specific areas: **UX/UI Design, AI, and Front-end development**. My goal is to gather relevant articles, tools, and trends automatically without spending hours scrolling\u2014ideally using AI to filter out the noise and summarize the best content for me. Here is my current situation: * I already installed **n8n locally** because I want to keep the costs as close to $0 as possible. * However, I recently looked into **Feedly** and I'm wondering if it's worth the effort to build and configure n8n workf",
+      "new": true
+    },
     {
       "id": "1yc0tt1",
       "created_utc": 1796321001,
@@ -12,62 +34,62 @@
       "author": "Jaded-Isopod-4754",
       "url": "https://www.reddit.com/r/automation/comments/1yc0tt1/need_some_advice_on_automating_proposal_tracking/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yc031i",
       "created_utc": 1796319307,
       "title": "What was the first AI task that got your non-tech team hooked?",
-      "score": 1,
-      "num_comments": 1,
+      "score": 11,
+      "num_comments": 13,
       "author": "thenewgengamer",
       "url": "https://www.reddit.com/r/automation/comments/1yc031i/what_was_the_first_ai_task_that_got_your_nontech/",
       "body": "for engineers it's obvious. for ops, HR and finance, i'm looking for the one boring weekly task that makes people go \"oh, that's actually useful\". what was it for your team? and how did you show it to them, a demo, a template, someone just using it in front of them?",
-      "new": true
+      "new": false
     },
     {
       "id": "1ybto8q",
       "created_utc": 1796303324,
       "title": "How do you implement accurate cloud chargeback across teams without spending weeks in spreadsheets?",
-      "score": 4,
-      "num_comments": 7,
+      "score": 5,
+      "num_comments": 10,
       "author": "imdark77",
       "url": "https://www.reddit.com/r/automation/comments/1ybto8q/how_do_you_implement_accurate_cloud_chargeback/",
       "body": "I work in Automation and every month we're buried in spreadsheets. We have twelve products teams sharing core databases and network infrastructure. Right now I'm exporting CSVs to match up allocation percentages. Then I have to manually piece together showback and chargeback breakdowns. It's slow and it's error-prone. I need a better system. How are you automating showback and chargeback notifications? ",
-      "new": true
+      "new": false
     },
     {
       "id": "1ybt9vz",
       "created_utc": 1796302166,
       "title": "Which social networks are worth scripting yourself and which aren't?",
-      "score": 6,
-      "num_comments": 6,
+      "score": 15,
+      "num_comments": 9,
       "author": "Academic-Tailor8716",
       "url": "https://www.reddit.com/r/automation/comments/1ybt9vz/which_social_networks_are_worth_scripting/",
       "body": "mastodon and bluesky are the two easy ones to post to from a script. mastodon hands out an access token once you register an app on your instance and bluesky takes an app password so cron job or a small n8n flow covers both tiktok and youtube are a bit different story. a fresh tiktok app posts everything as private until it passes their audit and youtube does the same with uploads from an unverified api project. those two can go through postiz or each apps own scheduler while the script sticks to the easy networks meta works for your own pages tho the long lived tokens run out after about 60 d",
-      "new": true
+      "new": false
     },
     {
       "id": "1ybqckq",
       "created_utc": 1796292146,
       "title": "If You Were Setting Up an Email Outreach System From Scratch, Which Tools Would You Choose?",
-      "score": 7,
-      "num_comments": 9,
+      "score": 8,
+      "num_comments": 15,
       "author": "EmetInteractive",
       "url": "https://www.reddit.com/r/automation/comments/1ybqckq/if_you_were_setting_up_an_email_outreach_system/",
       "body": "Building an email outreach system involves more than connecting a few inboxes and scheduling messages. You also have to think about how replies are handled, how follow-ups are organized, and what happens when deliverability starts becoming an issue. I've noticed that people often recommend Instantly for cold email automation, but I wonder how many other platforms are worth considering, especially for someone who wants to build a reliable setup without depending on just one tool. Some names that have come up during my research include Smartlead, Lemlist, and this email warmup solution: Warmysen",
-      "new": true
+      "new": false
     },
     {
       "id": "1ybosq5",
       "created_utc": 1796286202,
       "title": "Automated Purchasing Process What Is the Best Way to Collect Supplier Quotes?",
-      "score": 3,
-      "num_comments": 15,
+      "score": 5,
+      "num_comments": 21,
       "author": "Syosse-CH",
       "url": "https://www.reddit.com/r/automation/comments/1ybosq5/automated_purchasing_process_what_is_the_best_way/",
       "body": "Hellooo I am developing an automated purchasing process using Salesforce, n8n, PostgreSQL and a locally hosted AI model (Qwen). Here is how the process is planned: 1. Salesforce: When a product reaches its defined minimum stock level, the relevant product and order information is automatically sent to n8n via API. 2. n8n: Receives the data, processes it and stores all relevant information in PostgreSQL. 3. Qwen (local AI): Receives the prepared information and generates a purchase request email. 4. Email delivery: n8n automatically sends the request to the relevant supplier. 5. Supplier respon",
-      "new": true
+      "new": false
     },
     {
       "id": "1ybnz39",
@@ -78,7 +100,7 @@
       "author": "Mean_Cardiologist_59",
       "url": "https://www.reddit.com/r/automation/comments/1ybnz39/looking_for_a_deliverytech_cofounder_for_an_ai/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yblrrf",
@@ -89,7 +111,7 @@
       "author": "cckatwork",
       "url": "https://www.reddit.com/r/automation/comments/1yblrrf/how_should_i_start_with_playwright_ai_automation/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ybjxhh",
@@ -100,7 +122,7 @@
       "author": "Foreign_Ad_2402",
       "url": "https://www.reddit.com/r/automation/comments/1ybjxhh/title_looking_for_someone_who_can_help_automate/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yb6j4m",
@@ -111,7 +133,7 @@
       "author": "Sea-List8906",
       "url": "https://www.reddit.com/r/automation/comments/1yb6j4m/i_am_using_multilogin_cloud_phone_with/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yb53eq",
@@ -122,7 +144,7 @@
       "author": "Sebastiiaaan_M",
       "url": "https://www.reddit.com/r/automation/comments/1yb53eq/lindy_ai_alternatives_how_do_they_compare_for_low/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yb0lt4",
@@ -139,8 +161,8 @@
       "id": "1yaz936",
       "created_utc": 1796219921,
       "title": "Trying to automate a tedious and repetitive web based workflow. Help?",
-      "score": 29,
-      "num_comments": 53,
+      "score": 31,
+      "num_comments": 60,
       "author": "dialupbaby",
       "url": "https://www.reddit.com/r/automation/comments/1yaz936/trying_to_automate_a_tedious_and_repetitive_web/",
       "body": "I have some experience working with make and zapier and have successfully built some of my own automations. However I am thinking of my most ambitious project next. I run a business that has a repetitive and tedious workflow I\u2019d like to try to automate. Here\u2019s the full journey: User lands on page > submits a form > form is received via email with link to the trip page plus requested info like contact, how many travelers, travel type, etc > i log into one of many web based portal and perform a series of searches depending on date other variables (portal depends on requested product there are 30",
@@ -309,17 +331,6 @@
       "author": "GenesOutside",
       "url": "https://www.reddit.com/r/automation/comments/1y8hqnk/recommend_toolstutorials_to_capture_text_from/",
       "body": "My end goal is to have a variety of screen clips and videos converted to documents that I can save in their respective folders. I am using my MacBook, migrating from Windows. I have saved a ton screen clips, YouTube and Facebook shorts and videos, some to be filed properly, most to be converted to text to be useful. I want to take out as many of the slow manual steps as possible. I don't know what tools and tutorials to start looking at. I currently use copilot a little bit and I'm thinking about using Claude for part of the workflow.",
-      "new": false
-    },
-    {
-      "id": "1y84kdw",
-      "created_utc": 1795923272,
-      "title": "How do you balance modular workflows and maintenance costs when automating CRM processes?",
-      "score": 4,
-      "num_comments": 15,
-      "author": "LittleMissTampuhin",
-      "url": "https://www.reddit.com/r/automation/comments/1y84kdw/how_do_you_balance_modular_workflows_and/",
-      "body": "I'm a co-founder of a small startup, and managing leads has becoming increasily time consuming as our business grows. We get leads for website forms, emails, LinkedIn, and referrals, but still manually updating CRM records, organizing contact information, and keeping track of follow ups. It's easy for things to get missed when everything is spread across different platforms. Recently, a friend told me his experience with an AI-powered CRM automation tool (softsync). He uses its autopilot features to build several smaller, connected workflows to enrich company information, update contact record",
       "new": false
     }
   ],
