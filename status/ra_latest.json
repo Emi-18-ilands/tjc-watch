@@ -1,8 +1,19 @@
 {
-  "checked_at": "2026-12-05T18:54:32.277711+00:00",
+  "checked_at": "2026-12-06T00:53:17.851793+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1ydrqdz",
+      "created_utc": 1796503404,
+      "title": "What are you guys actually using AI agents for every week?",
+      "score": 4,
+      "num_comments": 13,
+      "author": "FawkesHB",
+      "url": "https://www.reddit.com/r/automation/comments/1ydrqdz/what_are_you_guys_actually_using_ai_agents_for/",
+      "body": "I keep seeing some pretty impressive agent demos where people do all sorts of crazy stuff with Genspark or Manus. But when it comes to my own work, I'm still not sure when an agent actually makes more sense than a regular ChatGPT prompt + some automation. Like, if I need to research a topic, pull together information from different sources and turn it into a report, I can already do most of that with existing AI tools. So I'm curious what tasks people here are actually handing off to agents. Not the \"I built an agent that can theoretically do X\" kind of stuff, but things you genuinely use ever",
+      "new": true
+    },
     {
       "id": "1ydokdh",
       "created_utc": 1796495175,
@@ -12,7 +23,7 @@
       "author": "Elyasians",
       "url": "https://www.reddit.com/r/automation/comments/1ydokdh/ive_been_through_a_few_rounds_of_picking_teams_to/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ydeysb",
@@ -23,18 +34,18 @@
       "author": "Ok_Milk4770",
       "url": "https://www.reddit.com/r/automation/comments/1ydeysb/building_an_lng_logistics_plant_monitoring/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ydeeul",
       "created_utc": 1796465347,
       "title": "How does it feel when a tech person builds a marketing product?",
-      "score": 0,
-      "num_comments": 2,
+      "score": 1,
+      "num_comments": 4,
       "author": "ad-tech",
       "url": "https://www.reddit.com/r/automation/comments/1ydeeul/how_does_it_feel_when_a_tech_person_builds_a/",
       "body": "For the first few months, it feels like a solved problem. I can automate marketing. I can build an algorithm that generates leads. I can build an agent that talks like me. I can automate the entire sales process. Then you ship it. And you realise something. Trying to automate everything is a bullshit idea. Automation is very good at scaling an answer. It is terrible at finding the question. And the question still gets found the old way: Sitting in a cafe with a pen and diary, asking: How do I actually reach people? The pen comes first. The code comes second.",
-      "new": true
+      "new": false
     },
     {
       "id": "1yd5pz6",
@@ -45,7 +56,7 @@
       "author": "Indian_Beta",
       "url": "https://www.reddit.com/r/automation/comments/1yd5pz6/automised_outreach_for_social_media/",
       "body": "Looking to automate the outreach of my business. Currently find majority of my clientele on social media (TikTok, Instagram etc). Is there a way to automate outreach on social media? ",
-      "new": true
+      "new": false
     },
     {
       "id": "1ycthbf",
