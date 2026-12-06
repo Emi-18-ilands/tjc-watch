@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T08:44:06.511242+00:00",
+  "checked_at": "2026-12-06T17:47:07.112247+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
@@ -7,8 +7,8 @@
       "id": "1ydrqdz",
       "created_utc": 1796503404,
       "title": "What are you guys actually using AI agents for every week?",
-      "score": 7,
-      "num_comments": 16,
+      "score": 16,
+      "num_comments": 28,
       "author": "FawkesHB",
       "url": "https://www.reddit.com/r/automation/comments/1ydrqdz/what_are_you_guys_actually_using_ai_agents_for/",
       "body": "I keep seeing some pretty impressive agent demos where people do all sorts of crazy stuff with Genspark or Manus. But when it comes to my own work, I'm still not sure when an agent actually makes more sense than a regular ChatGPT prompt + some automation. Like, if I need to research a topic, pull together information from different sources and turn it into a report, I can already do most of that with existing AI tools. So I'm curious what tasks people here are actually handing off to agents. Not the \"I built an agent that can theoretically do X\" kind of stuff, but things you genuinely use ever",
@@ -40,8 +40,8 @@
       "id": "1ydeeul",
       "created_utc": 1796465347,
       "title": "How does it feel when a tech person builds a marketing product?",
-      "score": 1,
-      "num_comments": 4,
+      "score": 3,
+      "num_comments": 8,
       "author": "ad-tech",
       "url": "https://www.reddit.com/r/automation/comments/1ydeeul/how_does_it_feel_when_a_tech_person_builds_a/",
       "body": "For the first few months, it feels like a solved problem. I can automate marketing. I can build an algorithm that generates leads. I can build an agent that talks like me. I can automate the entire sales process. Then you ship it. And you realise something. Trying to automate everything is a bullshit idea. Automation is very good at scaling an answer. It is terrible at finding the question. And the question still gets found the old way: Sitting in a cafe with a pen and diary, asking: How do I actually reach people? The pen comes first. The code comes second.",
@@ -52,7 +52,7 @@
       "created_utc": 1796435697,
       "title": "Automised outreach for social media?",
       "score": 10,
-      "num_comments": 17,
+      "num_comments": 19,
       "author": "Indian_Beta",
       "url": "https://www.reddit.com/r/automation/comments/1yd5pz6/automised_outreach_for_social_media/",
       "body": "Looking to automate the outreach of my business. Currently find majority of my clientele on social media (TikTok, Instagram etc). Is there a way to automate outreach on social media? ",
@@ -320,17 +320,6 @@
       "author": "for-entire-phonly",
       "url": "https://www.reddit.com/r/automation/comments/1ya2x8n/anyone_tired_of_scraping_workflows_breaking_every/",
       "body": " I Built a simple weekly tracker to watch competitor pricing pages and Reddit mentions for a small side business. Every few days a site changes its layout or throws up a verification wall and the whole thing quietly stops working. Swapped the broken parts out for plain lookup calls through Monid and a Google Sheet, a been way less fragile so far, though a couple weird sites still fail randomly. What are u guys using for basic web monitoring that doesn't need fix every day haha lmk?",
-      "new": false
-    },
-    {
-      "id": "1y9wte7",
-      "created_utc": 1796109179,
-      "title": "Help with automation",
-      "score": 1,
-      "num_comments": 1,
-      "author": "Apart_Knowledge_7937",
-      "url": "https://www.reddit.com/r/automation/comments/1y9wte7/help_with_automation/",
-      "body": "[removed]",
       "new": false
     }
   ],
