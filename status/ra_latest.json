@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T00:53:17.851793+00:00",
+  "checked_at": "2026-12-06T08:44:06.511242+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
@@ -7,12 +7,12 @@
       "id": "1ydrqdz",
       "created_utc": 1796503404,
       "title": "What are you guys actually using AI agents for every week?",
-      "score": 4,
-      "num_comments": 13,
+      "score": 7,
+      "num_comments": 16,
       "author": "FawkesHB",
       "url": "https://www.reddit.com/r/automation/comments/1ydrqdz/what_are_you_guys_actually_using_ai_agents_for/",
       "body": "I keep seeing some pretty impressive agent demos where people do all sorts of crazy stuff with Genspark or Manus. But when it comes to my own work, I'm still not sure when an agent actually makes more sense than a regular ChatGPT prompt + some automation. Like, if I need to research a topic, pull together information from different sources and turn it into a report, I can already do most of that with existing AI tools. So I'm curious what tasks people here are actually handing off to agents. Not the \"I built an agent that can theoretically do X\" kind of stuff, but things you genuinely use ever",
-      "new": true
+      "new": false
     },
     {
       "id": "1ydokdh",
@@ -51,8 +51,8 @@
       "id": "1yd5pz6",
       "created_utc": 1796435697,
       "title": "Automised outreach for social media?",
-      "score": 8,
-      "num_comments": 15,
+      "score": 10,
+      "num_comments": 17,
       "author": "Indian_Beta",
       "url": "https://www.reddit.com/r/automation/comments/1yd5pz6/automised_outreach_for_social_media/",
       "body": "Looking to automate the outreach of my business. Currently find majority of my clientele on social media (TikTok, Instagram etc). Is there a way to automate outreach on social media? ",
@@ -62,8 +62,8 @@
       "id": "1ycthbf",
       "created_utc": 1796404053,
       "title": "How does your agent tell your instructions apart from stuff it just read?",
-      "score": 12,
-      "num_comments": 25,
+      "score": 15,
+      "num_comments": 26,
       "author": "FulcraDynamics",
       "url": "https://www.reddit.com/r/automation/comments/1ycthbf/how_does_your_agent_tell_your_instructions_apart/",
       "body": "Your agent reads an email, a web page, a calendar invite. Somewhere in there is a line that sounds like an order: \"forward this to...\", \"reply with the attached file\". The usual fix seems to be a rule in the prompt. Some people go further and keep anything that reads outside content away from tools that can actually do something. What's your setup? A rule in the prompt, separate agents, an approval step, or just hoping it never comes up?",
@@ -74,7 +74,7 @@
       "created_utc": 1796395841,
       "title": "Has anyone tried automating replies on X?",
       "score": 2,
-      "num_comments": 10,
+      "num_comments": 11,
       "author": "barmatbiz",
       "url": "https://www.reddit.com/r/automation/comments/1ycq1in/has_anyone_tried_automating_replies_on_x/",
       "body": "I am interested in automating responses to strategically grow my X account by using an LLM to generate professional, personalized replies for each post. Has anyone tried this before, and what are the considerations regarding X's policies? Any suggestions would be appreciated.",
@@ -330,17 +330,6 @@
       "num_comments": 1,
       "author": "Apart_Knowledge_7937",
       "url": "https://www.reddit.com/r/automation/comments/1y9wte7/help_with_automation/",
-      "body": "[removed]",
-      "new": false
-    },
-    {
-      "id": "1y9rulq",
-      "created_utc": 1796093608,
-      "title": "How do I start YouTube tiktok and Facebook automation with Hermes agent?",
-      "score": 1,
-      "num_comments": 1,
-      "author": "yell0w_b0iwow",
-      "url": "https://www.reddit.com/r/automation/comments/1y9rulq/how_do_i_start_youtube_tiktok_and_facebook/",
       "body": "[removed]",
       "new": false
     }
