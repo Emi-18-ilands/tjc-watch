@@ -1,14 +1,36 @@
 {
-  "checked_at": "2026-12-06T17:47:07.112247+00:00",
+  "checked_at": "2026-12-07T00:05:40.759162+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
     {
+      "id": "1yeh6ci",
+      "created_utc": 1796582184,
+      "title": "Built our company-wide marketing reporting in n8n instead of buying a tool",
+      "score": 1,
+      "num_comments": 2,
+      "author": "easybits_ai",
+      "url": "https://www.reddit.com/r/automation/comments/1yeh6ci/built_our_companywide_marketing_reporting_in_n8n/",
+      "body": "",
+      "new": true
+    },
+    {
+      "id": "1yefzc3",
+      "created_utc": 1796579235,
+      "title": "Where do you draw the line between automating lead qualification and handing it to a human?",
+      "score": 2,
+      "num_comments": 9,
+      "author": "MeherNolan67",
+      "url": "https://www.reddit.com/r/automation/comments/1yefzc3/where_do_you_draw_the_line_between_automating/",
+      "body": "I\u2019ve been looking at a few lead workflows lately and I keep getting stuck on the same thing. It's that just because you can automate a qualification step doesn\u2019t mean the result is actually reliable. A form can ask for budget, timeline, location, etc., but people put in whatever gets them through the form. Same with lead scores. If most of the score comes from stuff the lead entered themselves, the number can look pretty convincing without really telling you much. I\u2019ve started liking the idea of using automation for the first pass instead. Gather the context, ask the basic questions, clean up ",
+      "new": true
+    },
+    {
       "id": "1ydrqdz",
       "created_utc": 1796503404,
       "title": "What are you guys actually using AI agents for every week?",
-      "score": 16,
-      "num_comments": 28,
+      "score": 21,
+      "num_comments": 35,
       "author": "FawkesHB",
       "url": "https://www.reddit.com/r/automation/comments/1ydrqdz/what_are_you_guys_actually_using_ai_agents_for/",
       "body": "I keep seeing some pretty impressive agent demos where people do all sorts of crazy stuff with Genspark or Manus. But when it comes to my own work, I'm still not sure when an agent actually makes more sense than a regular ChatGPT prompt + some automation. Like, if I need to research a topic, pull together information from different sources and turn it into a report, I can already do most of that with existing AI tools. So I'm curious what tasks people here are actually handing off to agents. Not the \"I built an agent that can theoretically do X\" kind of stuff, but things you genuinely use ever",
@@ -41,7 +63,7 @@
       "created_utc": 1796465347,
       "title": "How does it feel when a tech person builds a marketing product?",
       "score": 3,
-      "num_comments": 8,
+      "num_comments": 11,
       "author": "ad-tech",
       "url": "https://www.reddit.com/r/automation/comments/1ydeeul/how_does_it_feel_when_a_tech_person_builds_a/",
       "body": "For the first few months, it feels like a solved problem. I can automate marketing. I can build an algorithm that generates leads. I can build an agent that talks like me. I can automate the entire sales process. Then you ship it. And you realise something. Trying to automate everything is a bullshit idea. Automation is very good at scaling an answer. It is terrible at finding the question. And the question still gets found the old way: Sitting in a cafe with a pen and diary, asking: How do I actually reach people? The pen comes first. The code comes second.",
@@ -298,28 +320,6 @@
       "author": "Miserable-Plenty-732",
       "url": "https://www.reddit.com/r/automation/comments/1yajgjh/building_ai_automations_with_make_n8n_zapier_but/",
       "body": "I build workflows with Make, n8n and Zapier. My work includes APIs, webhooks, deduplication, error handling, email follow-ups, and more. I have profiles on Upwork and Fiverr, but I'm not getting jobs. I also apply to remote automation roles, and most of them never reply, not even with an interview invite. I've put together a Google Drive portfolio with explanations, videos, and screenshots of my workflows. For those of you who get clients or get hired in AI automation: what made the difference for you? Is it the portfolio, the niche you chose, how you pitch, where you find leads, or something ",
-      "new": false
-    },
-    {
-      "id": "1ya6ld2",
-      "created_utc": 1796139779,
-      "title": "We've been trying to make AI actually useful in day-to-day business operations",
-      "score": 0,
-      "num_comments": 1,
-      "author": "Alternative-Loan4030",
-      "url": "https://www.reddit.com/r/automation/comments/1ya6ld2/weve_been_trying_to_make_ai_actually_useful_in/",
-      "body": "[removed]",
-      "new": false
-    },
-    {
-      "id": "1ya2x8n",
-      "created_utc": 1796130637,
-      "title": "Anyone tired of scraping workflows breaking every single week?",
-      "score": 10,
-      "num_comments": 30,
-      "author": "for-entire-phonly",
-      "url": "https://www.reddit.com/r/automation/comments/1ya2x8n/anyone_tired_of_scraping_workflows_breaking_every/",
-      "body": " I Built a simple weekly tracker to watch competitor pricing pages and Reddit mentions for a small side business. Every few days a site changes its layout or throws up a verification wall and the whole thing quietly stops working. Swapped the broken parts out for plain lookup calls through Monid and a Google Sheet, a been way less fragile so far, though a couple weird sites still fail randomly. What are u guys using for basic web monitoring that doesn't need fix every day haha lmk?",
       "new": false
     }
   ],
