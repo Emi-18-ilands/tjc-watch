@@ -1,8 +1,19 @@
 {
-  "checked_at": "2026-12-07T00:05:40.759162+00:00",
+  "checked_at": "2026-12-07T07:55:11.844718+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1yew6tg",
+      "created_utc": 1796625141,
+      "title": "Which boring weekly task finally got your ops, HR or finance team using AI?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Acceptable_Break_179",
+      "url": "https://www.reddit.com/r/automation/comments/1yew6tg/which_boring_weekly_task_finally_got_your_ops_hr/",
+      "body": "for engineers it's obvious. for ops, HR and finance, i'm looking for the one boring weekly task that makes people go \"oh, that's actually useful\". what was it for your team? and how did you show it to them, a demo, a template, someone just using it in front of them?",
+      "new": true
+    },
     {
       "id": "1yeh6ci",
       "created_utc": 1796582184,
@@ -12,18 +23,18 @@
       "author": "easybits_ai",
       "url": "https://www.reddit.com/r/automation/comments/1yeh6ci/built_our_companywide_marketing_reporting_in_n8n/",
       "body": "",
-      "new": true
+      "new": false
     },
     {
       "id": "1yefzc3",
       "created_utc": 1796579235,
       "title": "Where do you draw the line between automating lead qualification and handing it to a human?",
       "score": 2,
-      "num_comments": 9,
+      "num_comments": 11,
       "author": "MeherNolan67",
       "url": "https://www.reddit.com/r/automation/comments/1yefzc3/where_do_you_draw_the_line_between_automating/",
       "body": "I\u2019ve been looking at a few lead workflows lately and I keep getting stuck on the same thing. It's that just because you can automate a qualification step doesn\u2019t mean the result is actually reliable. A form can ask for budget, timeline, location, etc., but people put in whatever gets them through the form. Same with lead scores. If most of the score comes from stuff the lead entered themselves, the number can look pretty convincing without really telling you much. I\u2019ve started liking the idea of using automation for the first pass instead. Gather the context, ask the basic questions, clean up ",
-      "new": true
+      "new": false
     },
     {
       "id": "1ydrqdz",
