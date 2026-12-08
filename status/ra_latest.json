@@ -1,8 +1,30 @@
 {
-  "checked_at": "2026-12-07T21:43:11.259674+00:00",
+  "checked_at": "2026-12-08T07:33:36.648272+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1yfn2ua",
+      "created_utc": 1796700793,
+      "title": "When webhooks can arrive out of order, what should your workflow store?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "YungsEnterprises",
+      "url": "https://www.reddit.com/r/automation/comments/1yfn2ua/when_webhooks_can_arrive_out_of_order_what_should/",
+      "body": "[removed]",
+      "new": true
+    },
+    {
+      "id": "1yfgbvq",
+      "created_utc": 1796681868,
+      "title": "Giving crystal-clear instructions to AI without writing a novel: what are your fundamentals?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Loom_Logic",
+      "url": "https://www.reddit.com/r/automation/comments/1yfgbvq/giving_crystalclear_instructions_to_ai_without/",
+      "body": "[removed]",
+      "new": true
+    },
     {
       "id": "1yf26mz",
       "created_utc": 1796647201,
@@ -12,7 +34,7 @@
       "author": "Top_Ad_2580",
       "url": "https://www.reddit.com/r/automation/comments/1yf26mz/software_that_prices_a_job_without_seeing_the/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yf1eqm",
@@ -23,14 +45,14 @@
       "author": "Empty_Ad_9654",
       "url": "https://www.reddit.com/r/automation/comments/1yf1eqm/how_do_you_turn_a_oneoff_ai_agent_audit_into_a/",
       "body": "I\u2019m building BuyerGap - an automated QA/CRO tool that deploys synthetic AI shoppers onto a site to navigate the buying funnel (landing to checkout) and output structured friction reports. Right now, the free tier runs a single manual trigger: 1 buyer persona on 1 viewport (desktop or mobile). The thesis for the paid tier is coverage and regression: one persona on desktop doesn't reflect how a rushed mobile user or a price-sensitive first-time buyer experiences the funnel, and any UI deploy can quietly break checkout flows. In practice, though, users run the 1 free test, fix the obvious bugs it",
-      "new": true
+      "new": false
     },
     {
       "id": "1yew6tg",
       "created_utc": 1796625141,
       "title": "Which boring weekly task finally got your ops, HR or finance team using AI?",
-      "score": 6,
-      "num_comments": 10,
+      "score": 7,
+      "num_comments": 12,
       "author": "Acceptable_Break_179",
       "url": "https://www.reddit.com/r/automation/comments/1yew6tg/which_boring_weekly_task_finally_got_your_ops_hr/",
       "body": "for engineers it's obvious. for ops, HR and finance, i'm looking for the one boring weekly task that makes people go \"oh, that's actually useful\". what was it for your team? and how did you show it to them, a demo, a template, someone just using it in front of them?",
@@ -52,7 +74,7 @@
       "created_utc": 1796579235,
       "title": "Where do you draw the line between automating lead qualification and handing it to a human?",
       "score": 2,
-      "num_comments": 15,
+      "num_comments": 17,
       "author": "MeherNolan67",
       "url": "https://www.reddit.com/r/automation/comments/1yefzc3/where_do_you_draw_the_line_between_automating/",
       "body": "I\u2019ve been looking at a few lead workflows lately and I keep getting stuck on the same thing. It's that just because you can automate a qualification step doesn\u2019t mean the result is actually reliable. A form can ask for budget, timeline, location, etc., but people put in whatever gets them through the form. Same with lead scores. If most of the score comes from stuff the lead entered themselves, the number can look pretty convincing without really telling you much. I\u2019ve started liking the idea of using automation for the first pass instead. Gather the context, ask the basic questions, clean up ",
@@ -253,28 +275,6 @@
       "num_comments": 1,
       "author": "Foreign_Ad_2402",
       "url": "https://www.reddit.com/r/automation/comments/1ybjxhh/title_looking_for_someone_who_can_help_automate/",
-      "body": "[removed]",
-      "new": false
-    },
-    {
-      "id": "1yb6j4m",
-      "created_utc": 1796236220,
-      "title": "I am using Multilogin cloud phone with TikTok/Instagram accounts, wondering how it worked for you and what tools do you suggest.",
-      "score": 1,
-      "num_comments": 1,
-      "author": "Sea-List8906",
-      "url": "https://www.reddit.com/r/automation/comments/1yb6j4m/i_am_using_multilogin_cloud_phone_with/",
-      "body": "[removed]",
-      "new": false
-    },
-    {
-      "id": "1yb53eq",
-      "created_utc": 1796233180,
-      "title": "Lindy AI alternatives how do they compare for low code automation?",
-      "score": 1,
-      "num_comments": 1,
-      "author": "Sebastiiaaan_M",
-      "url": "https://www.reddit.com/r/automation/comments/1yb53eq/lindy_ai_alternatives_how_do_they_compare_for_low/",
       "body": "[removed]",
       "new": false
     }
