@@ -1,8 +1,41 @@
 {
-  "checked_at": "2026-12-09T18:49:04.981153+00:00",
+  "checked_at": "2026-12-10T08:11:33.171544+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1yh5ydc",
+      "created_utc": 1796864327,
+      "title": "When everything triggers an alarm, how do you decide what actually needs attention?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Amanat_Afolabi",
+      "url": "https://www.reddit.com/r/automation/comments/1yh5ydc/when_everything_triggers_an_alarm_how_do_you/",
+      "body": "[removed]",
+      "new": true
+    },
+    {
+      "id": "1yh2afm",
+      "created_utc": 1796853978,
+      "title": "Looking for 2\u20133 n8n builders to be founding creators on a marketplace for small US businesses",
+      "score": 1,
+      "num_comments": 1,
+      "author": "automatedsoultions",
+      "url": "https://www.reddit.com/r/automation/comments/1yh2afm/looking_for_23_n8n_builders_to_be_founding/",
+      "body": "[removed]",
+      "new": true
+    },
+    {
+      "id": "1ygyq26",
+      "created_utc": 1796844740,
+      "title": "Six months ago people kept telling me \"we don't want AI\". Now even my parents use it. Anyone else seeing this shift?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "theagencyhq",
+      "url": "https://www.reddit.com/r/automation/comments/1ygyq26/six_months_ago_people_kept_telling_me_we_dont/",
+      "body": "[removed]",
+      "new": true
+    },
     {
       "id": "1yguk5b",
       "created_utc": 1796834674,
@@ -12,18 +45,18 @@
       "author": "aaagever",
       "url": "https://www.reddit.com/r/automation/comments/1yguk5b/anyone_building_an_agentapp_that_users_workato/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ygrx1b",
       "created_utc": 1796828095,
       "title": "Which month-end finance task did your team actually hand over to AI?",
-      "score": 5,
-      "num_comments": 7,
+      "score": 9,
+      "num_comments": 12,
       "author": "booshki_2382",
       "url": "https://www.reddit.com/r/automation/comments/1ygrx1b/which_monthend_finance_task_did_your_team/",
       "body": "Month end still seems to be mostly manual for a lot of small finance and accounting teams. chasing missing receipts, writing the short summary each client or manager gets, explaining odd transactions. A few people use AI for emails, but the month-end stuff rarely sticks past a first try. for those who got it working: which month-end task did you hand to AI first, and what did you have to set up before people trusted the output?",
-      "new": true
+      "new": false
     },
     {
       "id": "1ygrn4q",
@@ -34,7 +67,7 @@
       "author": "jinwandalaohu_2323",
       "url": "https://www.reddit.com/r/automation/comments/1ygrn4q/how_to_archive_x_posts_in_google_sheets_without/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ygnfft",
@@ -45,7 +78,7 @@
       "author": "Special-Landscape893",
       "url": "https://www.reddit.com/r/automation/comments/1ygnfft/what_should_i_negotiate_for_after_developing/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yghfe8",
@@ -56,14 +89,14 @@
       "author": "aaagever",
       "url": "https://www.reddit.com/r/automation/comments/1yghfe8/anyone_building_an_agentapp_on_workato/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yg2cki",
       "created_utc": 1796749338,
       "title": "What's the most boring thing you've automated that ended up saving you a ton of time?",
-      "score": 12,
-      "num_comments": 42,
+      "score": 15,
+      "num_comments": 45,
       "author": "LeberkasInvestor",
       "url": "https://www.reddit.com/r/automation/comments/1yg2cki/whats_the_most_boring_thing_youve_automated_that/",
       "body": "I keep looking into AI agents and all these fancy automations but I feel like I'm probably overlooking some really simple stuff. What's something you\u00b4ve automated that made you think \"why didn't I do this years ago?\" Curious what tools you're using too?",
@@ -221,28 +254,6 @@
       "author": "ad-tech",
       "url": "https://www.reddit.com/r/automation/comments/1ydeeul/how_does_it_feel_when_a_tech_person_builds_a/",
       "body": "For the first few months, it feels like a solved problem. I can automate marketing. I can build an algorithm that generates leads. I can build an agent that talks like me. I can automate the entire sales process. Then you ship it. And you realise something. Trying to automate everything is a bullshit idea. Automation is very good at scaling an answer. It is terrible at finding the question. And the question still gets found the old way: Sitting in a cafe with a pen and diary, asking: How do I actually reach people? The pen comes first. The code comes second.",
-      "new": false
-    },
-    {
-      "id": "1yd5pz6",
-      "created_utc": 1796435697,
-      "title": "Automised outreach for social media?",
-      "score": 10,
-      "num_comments": 19,
-      "author": "Indian_Beta",
-      "url": "https://www.reddit.com/r/automation/comments/1yd5pz6/automised_outreach_for_social_media/",
-      "body": "Looking to automate the outreach of my business. Currently find majority of my clientele on social media (TikTok, Instagram etc). Is there a way to automate outreach on social media? ",
-      "new": false
-    },
-    {
-      "id": "1ycthbf",
-      "created_utc": 1796404053,
-      "title": "How does your agent tell your instructions apart from stuff it just read?",
-      "score": 15,
-      "num_comments": 26,
-      "author": "FulcraDynamics",
-      "url": "https://www.reddit.com/r/automation/comments/1ycthbf/how_does_your_agent_tell_your_instructions_apart/",
-      "body": "Your agent reads an email, a web page, a calendar invite. Somewhere in there is a line that sounds like an order: \"forward this to...\", \"reply with the attached file\". The usual fix seems to be a rule in the prompt. Some people go further and keep anything that reads outside content away from tools that can actually do something. What's your setup? A rule in the prompt, separate agents, an approval step, or just hoping it never comes up?",
       "new": false
     }
   ],
