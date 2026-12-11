@@ -1,8 +1,30 @@
 {
-  "checked_at": "2026-12-10T08:11:33.171544+00:00",
+  "checked_at": "2026-12-11T01:56:04.175528+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1yhkaqo",
+      "created_utc": 1796913645,
+      "title": "Most AI agent advice assumes you want to scale",
+      "score": 1,
+      "num_comments": 1,
+      "author": "TruthUnique425",
+      "url": "https://www.reddit.com/r/automation/comments/1yhkaqo/most_ai_agent_advice_assumes_you_want_to_scale/",
+      "body": "[removed]",
+      "new": true
+    },
+    {
+      "id": "1yhk247",
+      "created_utc": 1796913010,
+      "title": "Most AI agent advice assumes you want to scale",
+      "score": 1,
+      "num_comments": 1,
+      "author": "TruthUnique425",
+      "url": "https://www.reddit.com/r/automation/comments/1yhk247/most_ai_agent_advice_assumes_you_want_to_scale/",
+      "body": "[removed]",
+      "new": true
+    },
     {
       "id": "1yh5ydc",
       "created_utc": 1796864327,
@@ -12,7 +34,7 @@
       "author": "Amanat_Afolabi",
       "url": "https://www.reddit.com/r/automation/comments/1yh5ydc/when_everything_triggers_an_alarm_how_do_you/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yh2afm",
@@ -23,7 +45,7 @@
       "author": "automatedsoultions",
       "url": "https://www.reddit.com/r/automation/comments/1yh2afm/looking_for_23_n8n_builders_to_be_founding/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ygyq26",
@@ -34,7 +56,7 @@
       "author": "theagencyhq",
       "url": "https://www.reddit.com/r/automation/comments/1ygyq26/six_months_ago_people_kept_telling_me_we_dont/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yguk5b",
@@ -51,8 +73,8 @@
       "id": "1ygrx1b",
       "created_utc": 1796828095,
       "title": "Which month-end finance task did your team actually hand over to AI?",
-      "score": 9,
-      "num_comments": 12,
+      "score": 10,
+      "num_comments": 13,
       "author": "booshki_2382",
       "url": "https://www.reddit.com/r/automation/comments/1ygrx1b/which_monthend_finance_task_did_your_team/",
       "body": "Month end still seems to be mostly manual for a lot of small finance and accounting teams. chasing missing receipts, writing the short summary each client or manager gets, explaining odd transactions. A few people use AI for emails, but the month-end stuff rarely sticks past a first try. for those who got it working: which month-end task did you hand to AI first, and what did you have to set up before people trusted the output?",
@@ -210,50 +232,6 @@
       "author": "MeherNolan67",
       "url": "https://www.reddit.com/r/automation/comments/1yefzc3/where_do_you_draw_the_line_between_automating/",
       "body": "I\u2019ve been looking at a few lead workflows lately and I keep getting stuck on the same thing. It's that just because you can automate a qualification step doesn\u2019t mean the result is actually reliable. A form can ask for budget, timeline, location, etc., but people put in whatever gets them through the form. Same with lead scores. If most of the score comes from stuff the lead entered themselves, the number can look pretty convincing without really telling you much. I\u2019ve started liking the idea of using automation for the first pass instead. Gather the context, ask the basic questions, clean up ",
-      "new": false
-    },
-    {
-      "id": "1ydrqdz",
-      "created_utc": 1796503404,
-      "title": "What are you guys actually using AI agents for every week?",
-      "score": 22,
-      "num_comments": 39,
-      "author": "FawkesHB",
-      "url": "https://www.reddit.com/r/automation/comments/1ydrqdz/what_are_you_guys_actually_using_ai_agents_for/",
-      "body": "I keep seeing some pretty impressive agent demos where people do all sorts of crazy stuff with Genspark or Manus. But when it comes to my own work, I'm still not sure when an agent actually makes more sense than a regular ChatGPT prompt + some automation. Like, if I need to research a topic, pull together information from different sources and turn it into a report, I can already do most of that with existing AI tools. So I'm curious what tasks people here are actually handing off to agents. Not the \"I built an agent that can theoretically do X\" kind of stuff, but things you genuinely use ever",
-      "new": false
-    },
-    {
-      "id": "1ydokdh",
-      "created_utc": 1796495175,
-      "title": "I\u2019ve been through a few rounds of picking teams to build everything from a SaaS dashboard to a recommendation engine",
-      "score": 1,
-      "num_comments": 1,
-      "author": "Elyasians",
-      "url": "https://www.reddit.com/r/automation/comments/1ydokdh/ive_been_through_a_few_rounds_of_picking_teams_to/",
-      "body": "[removed]",
-      "new": false
-    },
-    {
-      "id": "1ydeysb",
-      "created_utc": 1796467486,
-      "title": "Building an LNG Logistics & Plant Monitoring Automation System \u2013 Looking for Architectural Advice",
-      "score": 1,
-      "num_comments": 1,
-      "author": "Ok_Milk4770",
-      "url": "https://www.reddit.com/r/automation/comments/1ydeysb/building_an_lng_logistics_plant_monitoring/",
-      "body": "[removed]",
-      "new": false
-    },
-    {
-      "id": "1ydeeul",
-      "created_utc": 1796465347,
-      "title": "How does it feel when a tech person builds a marketing product?",
-      "score": 3,
-      "num_comments": 11,
-      "author": "ad-tech",
-      "url": "https://www.reddit.com/r/automation/comments/1ydeeul/how_does_it_feel_when_a_tech_person_builds_a/",
-      "body": "For the first few months, it feels like a solved problem. I can automate marketing. I can build an algorithm that generates leads. I can build an agent that talks like me. I can automate the entire sales process. Then you ship it. And you realise something. Trying to automate everything is a bullshit idea. Automation is very good at scaling an answer. It is terrible at finding the question. And the question still gets found the old way: Sitting in a cafe with a pen and diary, asking: How do I actually reach people? The pen comes first. The code comes second.",
       "new": false
     }
   ],
