@@ -1,8 +1,63 @@
 {
-  "checked_at": "2026-12-11T01:56:04.175528+00:00",
+  "checked_at": "2026-12-11T17:58:27.645550+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
+    {
+      "id": "1yifbtb",
+      "created_utc": 1797005606,
+      "title": "I'm learning how to build agentic workflow automations: drop an automation you want built and I'll build, test, and share a public link to it",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Weak-Garden3177",
+      "url": "https://www.reddit.com/r/automation/comments/1yifbtb/im_learning_how_to_build_agentic_workflow/",
+      "body": "[removed]",
+      "new": true
+    },
+    {
+      "id": "1yia4zl",
+      "created_utc": 1796991482,
+      "title": "Approvals scattered across email, WhatsApp, and paper signatures - how do you prove who approved what?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Few-Scheme7805",
+      "url": "https://www.reddit.com/r/automation/comments/1yia4zl/approvals_scattered_across_email_whatsapp_and/",
+      "body": "[removed]",
+      "new": true
+    },
+    {
+      "id": "1yi9ky9",
+      "created_utc": 1796989612,
+      "title": "Approvals scattered across email, WhatsApp, and paper signatures - how do you prove who approved what?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Few-Scheme7805",
+      "url": "https://www.reddit.com/r/automation/comments/1yi9ky9/approvals_scattered_across_email_whatsapp_and/",
+      "body": "[removed]",
+      "new": true
+    },
+    {
+      "id": "1yi6m40",
+      "created_utc": 1796977882,
+      "title": "has anyone automated their personal budget with AI or is a spreadsheet still better?",
+      "score": 1,
+      "num_comments": 11,
+      "author": "Prudent-Athlete-9848",
+      "url": "https://www.reddit.com/r/automation/comments/1yi6m40/has_anyone_automated_their_personal_budget_with/",
+      "body": "every month i say ill track spending properly and give up by week 2. seen ppl paste their bank statement into chatgpt or claude for a breakdown, sounds great but also kinda sketchy privacy wise if you set something up that actually lasted, what does it look like? fully automated or just a monthly \"heres my spending what stands out\" thing?",
+      "new": true
+    },
+    {
+      "id": "1yi2hk5",
+      "created_utc": 1796962796,
+      "title": "Agents can now order DoorDash by text. Uber says 500 of its 320M trips and orders came through an agent. Is anyone actually automating ordering?",
+      "score": 1,
+      "num_comments": 1,
+      "author": "Dedap85",
+      "url": "https://www.reddit.com/r/automation/comments/1yi2hk5/agents_can_now_order_doordash_by_text_uber_says/",
+      "body": "Instinct, the AI agent startup, announced a partnership with DoorDash this week. You connect your DoorDash account once, then text the agent what you need. The CEO's examples were sending a bottle of wine to a friend's party using the date and address from the invite, and filling a grocery cart from a screenshot of a list or recipe. The same TechCrunch piece had a number that cuts the other way. On Uber's Q3 call, the CFO said that out of 320 million trips and orders across Uber and Uber Eats, only 500 customers had used an agent to place an order. I keep going back and forth on what that gap ",
+      "new": true
+    },
     {
       "id": "1yhkaqo",
       "created_utc": 1796913645,
@@ -12,7 +67,7 @@
       "author": "TruthUnique425",
       "url": "https://www.reddit.com/r/automation/comments/1yhkaqo/most_ai_agent_advice_assumes_you_want_to_scale/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yhk247",
@@ -23,7 +78,7 @@
       "author": "TruthUnique425",
       "url": "https://www.reddit.com/r/automation/comments/1yhk247/most_ai_agent_advice_assumes_you_want_to_scale/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yh5ydc",
@@ -73,8 +128,8 @@
       "id": "1ygrx1b",
       "created_utc": 1796828095,
       "title": "Which month-end finance task did your team actually hand over to AI?",
-      "score": 10,
-      "num_comments": 13,
+      "score": 12,
+      "num_comments": 16,
       "author": "booshki_2382",
       "url": "https://www.reddit.com/r/automation/comments/1ygrx1b/which_monthend_finance_task_did_your_team/",
       "body": "Month end still seems to be mostly manual for a lot of small finance and accounting teams. chasing missing receipts, writing the short summary each client or manager gets, explaining odd transactions. A few people use AI for emails, but the month-end stuff rarely sticks past a first try. for those who got it working: which month-end task did you hand to AI first, and what did you have to set up before people trusted the output?",
@@ -210,28 +265,6 @@
       "author": "Acceptable_Break_179",
       "url": "https://www.reddit.com/r/automation/comments/1yew6tg/which_boring_weekly_task_finally_got_your_ops_hr/",
       "body": "for engineers it's obvious. for ops, HR and finance, i'm looking for the one boring weekly task that makes people go \"oh, that's actually useful\". what was it for your team? and how did you show it to them, a demo, a template, someone just using it in front of them?",
-      "new": false
-    },
-    {
-      "id": "1yeh6ci",
-      "created_utc": 1796582184,
-      "title": "Built our company-wide marketing reporting in n8n instead of buying a tool",
-      "score": 2,
-      "num_comments": 3,
-      "author": "easybits_ai",
-      "url": "https://www.reddit.com/r/automation/comments/1yeh6ci/built_our_companywide_marketing_reporting_in_n8n/",
-      "body": "",
-      "new": false
-    },
-    {
-      "id": "1yefzc3",
-      "created_utc": 1796579235,
-      "title": "Where do you draw the line between automating lead qualification and handing it to a human?",
-      "score": 2,
-      "num_comments": 17,
-      "author": "MeherNolan67",
-      "url": "https://www.reddit.com/r/automation/comments/1yefzc3/where_do_you_draw_the_line_between_automating/",
-      "body": "I\u2019ve been looking at a few lead workflows lately and I keep getting stuck on the same thing. It's that just because you can automate a qualification step doesn\u2019t mean the result is actually reliable. A form can ask for budget, timeline, location, etc., but people put in whatever gets them through the form. Same with lead scores. If most of the score comes from stuff the lead entered themselves, the number can look pretty convincing without really telling you much. I\u2019ve started liking the idea of using automation for the first pass instead. Gather the context, ask the basic questions, clean up ",
       "new": false
     }
   ],
