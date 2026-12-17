@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T14:14:54.345125+00:00",
+  "checked_at": "2026-12-17T19:15:05.628860+00:00",
   "subreddit": "automation",
   "ok": true,
   "requests": [
@@ -12,7 +12,7 @@
       "author": "gsumanta85",
       "url": "https://www.reddit.com/r/automation/comments/1ymuuvl/looking_for_help_building_an_ai_agent_for_global/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yml9rt",
@@ -23,7 +23,7 @@
       "author": "Sad-Technician-5552",
       "url": "https://www.reddit.com/r/automation/comments/1yml9rt/how_are_banks_testing_kyc_and_aml_controls_and_is/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ymkpnq",
@@ -34,7 +34,7 @@
       "author": "JamesdarkoAI",
       "url": "https://www.reddit.com/r/automation/comments/1ymkpnq/how_does_your_organization_prevent_approval/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1ymhz5w",
@@ -45,7 +45,7 @@
       "author": "FullAbbreviations891",
       "url": "https://www.reddit.com/r/automation/comments/1ymhz5w/which_automation_tool_do_you_actually_stick_with/",
       "body": "Between Zapier, Make, n8n, and custom Python scripts, it is easy to overcomplicate things before even launching a workflow. Which setup has been the most reliable for you without constant maintenance?",
-      "new": true
+      "new": false
     },
     {
       "id": "1ymhxo5",
@@ -56,7 +56,7 @@
       "author": "NickyD_",
       "url": "https://www.reddit.com/r/automation/comments/1ymhxo5/small_business_owner_looking_to_build_a_fully/",
       "body": "I own a construction company and I'm looking to start seriously integrating AI into my business beyond simply using it as a chatbot. I've been using ChatGPT for quite some time and have gotten a lot of value out of it. However, with how quickly AI is advancing, I'm trying to figure out which ecosystem is worth investing my time and money into before I start building out more complicated systems. My biggest priority right now is automating my marketing and content creation. I have a large backlog of videos that I've filmed at different projects, including educational content, customer testimoni",
-      "new": true
+      "new": false
     },
     {
       "id": "1ymc9x0",
@@ -67,7 +67,7 @@
       "author": "SoftNova_2405",
       "url": "https://www.reddit.com/r/automation/comments/1ymc9x0/looking_for_genuine_playwright_with_javascript/",
       "body": "[removed]",
-      "new": true
+      "new": false
     },
     {
       "id": "1yliep8",
@@ -298,17 +298,6 @@
       "author": "Dedap85",
       "url": "https://www.reddit.com/r/automation/comments/1yi2hk5/agents_can_now_order_doordash_by_text_uber_says/",
       "body": "Instinct, the AI agent startup, announced a partnership with DoorDash this week. You connect your DoorDash account once, then text the agent what you need. The CEO's examples were sending a bottle of wine to a friend's party using the date and address from the invite, and filling a grocery cart from a screenshot of a list or recipe. The same TechCrunch piece had a number that cuts the other way. On Uber's Q3 call, the CFO said that out of 320 million trips and orders across Uber and Uber Eats, only 500 customers had used an agent to place an order. I keep going back and forth on what that gap ",
-      "new": false
-    },
-    {
-      "id": "1yhkaqo",
-      "created_utc": 1796913645,
-      "title": "Most AI agent advice assumes you want to scale",
-      "score": 1,
-      "num_comments": 1,
-      "author": "TruthUnique425",
-      "url": "https://www.reddit.com/r/automation/comments/1yhkaqo/most_ai_agent_advice_assumes_you_want_to_scale/",
-      "body": "[removed]",
       "new": false
     }
   ],
