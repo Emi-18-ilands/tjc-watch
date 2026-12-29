@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-29T10:44:22.245196+00:00",
+  "checked_at": "2026-12-29T18:43:06.073959+00:00",
   "subreddit": "automation",
   "ok": false,
   "requests": [],
-  "error": "HTTP Error 500: Internal Server Error"
+  "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
 }
